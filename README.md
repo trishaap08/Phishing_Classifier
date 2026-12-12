@@ -106,3 +106,10 @@ venv\Scripts\activate.bat
 
 ### 5. Install Dependencies
 
+
+## AI Assistance
+
+### ChatGPT Conversation Links
+
+1. https://chatgpt.com/share/6b1d2ad2-a3b8-83ee-8b5d-10e132201421
+2. https://chatgpt.com/share/6b1d3550-db8c-83ee-9c36-48c09d766191
